@@ -3,14 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Personal interests including hiking, gardening, photography, and sketching." />
+    <meta name="description" content="Personal interests including hiking, gardening, photography, fishing, and sketching." />
     <title>Personal Interests</title>
+    <link rel="icon" href="favicon.ico" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="site-header">
       <nav class="nav container" aria-label="Primary navigation">
-        <a class="brand" href="index.html" aria-label="Resume home">
+        <a class="brand" href="https://gazzosman.github.io/MyProject/index.html" aria-label="Resume home">
           <span class="brand-mark">IT</span>
           <span>Professional Profile</span>
         </a>
@@ -19,9 +20,9 @@
           <span class="sr-only">Toggle navigation</span>
         </button>
         <div class="nav-links" id="nav-links">
-          <a href="index.html">Resume</a>
-          <a class="active" href="interests.html">Personal Interests</a>
-          <a href="contact.html">Contact</a>
+          <a href="https://gazzosman.github.io/MyProject/index.html">Resume</a>
+          <a class="active" href="https://gazzosman.github.io/MyProject/interests.html">Personal Interests</a>
+          <a href="https://gazzosman.github.io/MyProject/contact.html">Contact</a>
         </div>
       </nav>
     </header>
@@ -58,14 +59,7 @@
             </div>
           </article>
 
-          <article class="interest-card">
-            <div class="interest-art art-garden" aria-hidden="true">
-              <span class="garden-pot"></span>
-              <span class="stem stem-one"></span>
-              <span class="stem stem-two"></span>
-              <span class="leaf leaf-one"></span>
-              <span class="leaf leaf-two"></span>
-            </div>
+          <article class="interest-card garden-card">
             <div class="interest-copy">
               <p class="interest-number">02</p>
               <h2>Gardening</h2>
@@ -75,13 +69,28 @@
                 into growth.
               </p>
             </div>
+            <div class="interest-art art-garden">
+              <button class="garden-photo" type="button" aria-label="View green tomato photo full size">
+                <img src="DSC_0318_Original.JPG" alt="Green tomato growing on a garden plant" />
+              </button>
+              <button class="garden-photo" type="button" aria-label="View broad bean plant photo full size">
+                <img src="IMG_20210529_124712240_HDR_Original.jpg" alt="Broad bean plant growing in a garden" />
+              </button>
+              <button class="garden-photo" type="button" aria-label="View yellow squash photo full size">
+                <img src="IMG_20210703_151008035_Original.jpg" alt="Fresh yellow squash from the garden" />
+              </button>
+              <button class="garden-photo" type="button" aria-label="View butternut squash photo full size">
+                <img src="IMG_20210709_164729990_Original.jpg" alt="Butternut squash growing on a garden vine" />
+              </button>
+            </div>
           </article>
 
           <article class="interest-card">
-            <div class="interest-art art-camera" aria-hidden="true">
-              <span class="camera-body"></span>
-              <span class="camera-lens"></span>
-              <span class="camera-flash"></span>
+            <div class="interest-art art-camera">
+              <video class="photography-video" controls preload="metadata" playsinline aria-label="Photography video">
+                <source src="20250404_161616.mp4" type="video/mp4" />
+                Your browser does not support embedded video.
+              </video>
             </div>
             <div class="interest-copy">
               <p class="interest-number">03</p>
@@ -111,6 +120,24 @@
               </p>
             </div>
           </article>
+
+          <article class="interest-card">
+            <div class="interest-art art-fishing" aria-hidden="true">
+              <span class="fishing-sun"></span>
+              <span class="fishing-bank"></span>
+              <span class="fishing-boat"></span>
+              <span class="fishing-line"></span>
+            </div>
+            <div class="interest-copy">
+              <p class="interest-number">05</p>
+              <h2>Fishing</h2>
+              <p>
+                Fishing combines time outdoors with patience, observation, and
+                adaptability. It offers a calm way to reset while learning to
+                read changing conditions.
+              </p>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -118,7 +145,7 @@
         <div class="container">
           <p class="eyebrow">The full picture</p>
           <h2>Technical experience, with a creative side.</h2>
-          <a class="button button-light" href="index.html">View professional resume</a>
+          <a class="button button-light" href="https://gazzosman.github.io/MyProject/index.html">View professional resume</a>
         </div>
       </section>
     </main>
@@ -129,6 +156,12 @@
         <p>Greensboro, NC · <span id="year"></span></p>
       </div>
     </footer>
+
+    <dialog class="photo-viewer" aria-label="Full-size garden photo">
+      <button class="photo-viewer-close" type="button" aria-label="Close photo">&times;</button>
+      <img class="photo-viewer-image" alt="" />
+      <p class="photo-viewer-caption"></p>
+    </dialog>
 
     <script src="script.js"></script>
   </body>
