@@ -826,6 +826,40 @@ footer {
   background: linear-gradient(160deg, #cadde2 0%, #edf1e8 72%);
 }
 
+.interest-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  cursor: zoom-in;
+  background: #111;
+}
+
+.interest-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+  transition: transform 180ms ease;
+}
+
+.interest-photo:hover img,
+.interest-photo:focus-visible img {
+  transform: scale(1.03);
+}
+
+.interest-photo:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+
+.art-fishing .interest-photo img {
+  object-position: center 55%;
+}
+
 .sun {
   position: absolute;
   top: 66px;
