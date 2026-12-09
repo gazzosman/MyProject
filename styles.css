@@ -689,7 +689,11 @@ a {
 }
 
 .cert-card time {
+<<<<<<< HEAD
   color: var(--white);
+=======
+  color: #b9cbd5;
+>>>>>>> 0c749ec2567c1b3daa3534de6a8272645a4dc530
   font-size: 12px;
 }
 
@@ -963,11 +967,42 @@ footer {
   background: #111;
 }
 
-.photography-video {
+.art-photography {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  height: 280px;
+  background: var(--line);
+}
+
+.photography-photo {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  cursor: zoom-in;
+  background: #111;
+}
+
+.photography-photo img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
+  transition: transform 180ms ease;
+}
+
+.photography-photo:hover img,
+.photography-photo:focus-visible img {
+  transform: scale(1.04);
+}
+
+.photography-photo:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
 }
 
 .art-sketch {
@@ -1211,6 +1246,15 @@ footer {
     gap: 32px;
   }
 
+  .cert-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cert-card img,
+  .cert-placeholder {
+    max-width: 200px;
+  }
+
   .section-heading {
     position: static;
   }
@@ -1242,15 +1286,6 @@ footer {
     padding-left: 0;
   }
 
-  .cert-gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .cert-card img,
-  .cert-placeholder {
-    max-width: 200px;
-  }
-
   .skill-grid,
   .education-grid,
   .interest-grid {
@@ -1265,6 +1300,11 @@ footer {
   .interest-card-featured .interest-art,
   .interest-art {
     height: 280px;
+  }
+
+  .art-photography {
+    grid-template-columns: repeat(2, 1fr);
+    height: 420px;
   }
 
   .interest-card-featured .interest-copy {
@@ -1299,6 +1339,11 @@ footer {
     font-size: 66px;
   }
 
+  .cert-list li {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+  }
 }
 
 @media print {
